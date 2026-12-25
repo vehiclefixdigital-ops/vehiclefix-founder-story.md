@@ -85,6 +85,3 @@ The company's philosophy is simple:
 
 **You Drive It, We Fix It.**
 
-## Keywords
-
-VehicleFix, VehicleFix Hyderabad, Rajesh Ramavath, Banavath Mounika, Multi Brand Car Service Hyderabad, Luxury Car Service Hyderabad, Car Repair Hyderabad, Car Maintenance Hyderabad, Engine Diagnostics Hyderabad, Car AC Repair Hyderabad, Car Carbon Cleaning Hyderabad.
